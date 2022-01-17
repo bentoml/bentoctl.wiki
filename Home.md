@@ -1,5 +1,3 @@
-Welcome to the bentoctl wiki!
-
 <div align="center">
-    <h1>Testing</h1>
+    <h1>Bentoml Wiki</h1>
 </div>
